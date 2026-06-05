@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Draft Value Analyzer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Draft Value Analyzer</h1>
+      <p>Compare projected points to ADP and spot draft value</p>
+    </header>
+
+    <section class="controls" aria-label="Player filters">
+      <form id="search-form" class="search-form" action="#" novalidate>
+        <div class="search-wrap">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.35-4.35"></path>
+          </svg>
+          <label for="player-search" class="filter-label">Search players</label>
+          <input
+            type="search"
+            id="player-search"
+            class="search-input"
+            placeholder="Search by player name…"
+            autocomplete="off"
+            required
+          >
+        </div>
+        <button type="submit" id="search-btn" class="search-btn">Search</button>
+      </form>
+
+      <div class="filter-wrap">
+        <label for="position-filter" class="filter-label">Position</label>
+        <select id="position-filter" class="position-select" name="position">
+          <option value="all">All</option>
+          <option value="qb">QB</option>
+          <option value="rb">RB</option>
+          <option value="wr">WR</option>
+          <option value="te">TE</option>
+        </select>
+      </div>
+    </section>
+
+    <p id="search-status" class="search-status" hidden role="status" aria-live="polite"></p>
+
+    <section class="table-card" aria-label="Draft value rankings">
+      <div class="table-scroll">
+        <table class="draft-table">
+          <thead>
+            <tr>
+              <th scope="col">Player Name</th>
+              <th scope="col">Position</th>
+              <th scope="col">Projected Points</th>
+              <th scope="col">ADP</th>
+              <th scope="col">Value Score</th>
+              <th scope="col">Verdict</th>
+            </tr>
+          </thead>
+          <tbody id="player-table-body">
+            <tr id="empty-state-row" class="empty-state">
+              <td colspan="6">Search for a player and click Search to add them here.</td>
+            </tr>
+            <tr id="no-results-row" class="empty-state" hidden>
+              <td colspan="6">No players match this position. Try another filter or add more players.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="app-footer">
+      Sleeper (team &amp; position) + local adp.json (ADP &amp; projected points)
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
