@@ -1,22 +1,287 @@
 [
-    {
-      "name": "CeeDee Lamb",
-      "adp": 2.5,
-      "projected_points": 340
-    },
-    {
-      "name": "Christian McCaffrey",
-      "adp": 1.1,
-      "projected_points": 380
-    },
-    {
-      "name": "Amon-Ra St. Brown",
-      "adp": 8.0,
-      "projected_points": 310
-    },
-    {
-      "name": "Bijan Robinson",
-      "adp": 5.5,
-      "projected_points": 290
-    }
-  ]
+  {
+    "name": "Christian McCaffrey",
+    "position": "RB",
+    "snap_share": 83
+  },
+  {
+    "name": "Jonathan Taylor",
+    "position": "RB",
+    "snap_share": 82
+  },
+  {
+    "name": "Bijan Robinson",
+    "position": "RB",
+    "snap_share": 78
+  },
+  {
+    "name": "Saquon Barkley",
+    "position": "RB",
+    "snap_share": 78
+  },
+  {
+    "name": "Kyren Williams",
+    "position": "RB",
+    "snap_share": 68
+  },
+  {
+    "name": "Ashton Jeanty",
+    "position": "RB",
+    "snap_share": 78
+  },
+  {
+    "name": "Javonte Williams",
+    "position": "RB",
+    "snap_share": 68
+  },
+  {
+    "name": "Chase Brown",
+    "position": "RB",
+    "snap_share": 66
+  },
+  {
+    "name": "Jahmyr Gibbs",
+    "position": "RB",
+    "snap_share": 67
+  },
+  {
+    "name": "De'Von Achane",
+    "position": "RB",
+    "snap_share": 75
+  },
+  {
+    "name": "Travis Etienne Jr.",
+    "position": "RB",
+    "snap_share": 60
+  },
+  {
+    "name": "Tony Pollard",
+    "position": "RB",
+    "snap_share": 62
+  },
+  {
+    "name": "Breece Hall",
+    "position": "RB",
+    "snap_share": 64
+  },
+  {
+    "name": "James Cook III",
+    "position": "RB",
+    "snap_share": 56
+  },
+  {
+    "name": "D'Andre Swift",
+    "position": "RB",
+    "snap_share": 58
+  },
+  {
+    "name": "Rico Dowdle",
+    "position": "RB",
+    "snap_share": 56
+  },
+  {
+    "name": "Rachaad White",
+    "position": "RB",
+    "snap_share": 51
+  },
+  {
+    "name": "Woody Marks",
+    "position": "RB",
+    "snap_share": 52
+  },
+  {
+    "name": "Derrick Henry",
+    "position": "RB",
+    "snap_share": 55
+  },
+  {
+    "name": "Josh Jacobs",
+    "position": "RB",
+    "snap_share": 59
+  },
+  {
+    "name": "Tyrone Tracy Jr.",
+    "position": "RB",
+    "snap_share": 55
+  },
+  {
+    "name": "Rhamondre Stevenson",
+    "position": "RB",
+    "snap_share": 59
+  },
+  {
+    "name": "Kareem Hunt",
+    "position": "RB",
+    "snap_share": 48
+  },
+  {
+    "name": "Kenneth Gainwell",
+    "position": "RB",
+    "snap_share": 50
+  },
+  {
+    "name": "Kyle Juszczyk",
+    "position": "RB",
+    "snap_share": 45
+  },
+  {
+    "name": "TreVeyon Henderson",
+    "position": "RB",
+    "snap_share": 46
+  },
+  {
+    "name": "Kenneth Walker III",
+    "position": "RB",
+    "snap_share": 47
+  },
+  {
+    "name": "Zach Charbonnet",
+    "position": "RB",
+    "snap_share": 49
+  },
+  {
+    "name": "Jaylen Warren",
+    "position": "RB",
+    "snap_share": 50
+  },
+  {
+    "name": "RJ Harvey",
+    "position": "RB",
+    "snap_share": 42
+  },
+  {
+    "name": "Kimani Vidal",
+    "position": "RB",
+    "snap_share": 55
+  },
+  {
+    "name": "Kyle Monangai",
+    "position": "RB",
+    "snap_share": 41
+  },
+  {
+    "name": "Alvin Kamara",
+    "position": "RB",
+    "snap_share": 63
+  },
+  {
+    "name": "Quinshon Judkins",
+    "position": "RB",
+    "snap_share": 50
+  },
+  {
+    "name": "Chuba Hubbard",
+    "position": "RB",
+    "snap_share": 47
+  },
+  {
+    "name": "Isiah Pacheco",
+    "position": "RB",
+    "snap_share": 52
+  },
+  {
+    "name": "Bucky Irving",
+    "position": "RB",
+    "snap_share": 62
+  },
+  {
+    "name": "Jordan Mason",
+    "position": "RB",
+    "snap_share": 44
+  },
+  {
+    "name": "David Montgomery",
+    "position": "RB",
+    "snap_share": 37
+  },
+  {
+    "name": "Jacory Croskey-Merritt",
+    "position": "RB",
+    "snap_share": 39
+  },
+  {
+    "name": "Michael Carter",
+    "position": "RB",
+    "snap_share": 45
+  },
+  {
+    "name": "Omarion Hampton",
+    "position": "RB",
+    "snap_share": 63
+  },
+  {
+    "name": "Tyjae Spears",
+    "position": "RB",
+    "snap_share": 46
+  },
+  {
+    "name": "Aaron Jones Sr.",
+    "position": "RB",
+    "snap_share": 55
+  },
+  {
+    "name": "Alec Ingold",
+    "position": "RB",
+    "snap_share": 37
+  },
+  {
+    "name": "Samaje Perine",
+    "position": "RB",
+    "snap_share": 35
+  },
+  {
+    "name": "J.K. Dobbins",
+    "position": "RB",
+    "snap_share": 51
+  },
+  {
+    "name": "Cam Skattebo",
+    "position": "RB",
+    "snap_share": 54
+  },
+  {
+    "name": "Bam Knight",
+    "position": "RB",
+    "snap_share": 40
+  },
+  {
+    "name": "Patrick Ricard",
+    "position": "RB",
+    "snap_share": 41
+  },
+  {
+    "name": "Devin Neal",
+    "position": "RB",
+    "snap_share": 45
+  },
+  {
+    "name": "Justice Hill",
+    "position": "RB",
+    "snap_share": 37
+  },
+  {
+    "name": "Audric Estime",
+    "position": "RB",
+    "snap_share": 46
+  },
+  {
+    "name": "Trey Benson",
+    "position": "RB",
+    "snap_share": 48
+  },
+  {
+    "name": "James Conner",
+    "position": "RB",
+    "snap_share": 50
+  },
+  {
+    "name": "Austin Ekeler",
+    "position": "RB",
+    "snap_share": 50
+  },
+  {
+    "name": "Ty Chandler",
+    "position": "RB",
+    "snap_share": 35
+  }
+]
